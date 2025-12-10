@@ -52,4 +52,6 @@ export const colors = {
   // Gradients
   gradientStart: "#461053",
   gradientEnd: "#9c27b0",
+
+  red: "#dc2626",
 };

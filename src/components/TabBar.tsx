@@ -1,8 +1,8 @@
 import React from "react";
-import { StyleSheet, Text, TouchableOpacity, View, Image } from "react-native";
+import { Image, StyleSheet, Text, TouchableOpacity, View } from "react-native";
 import { imageUrl } from "../lib/api";
+import { ScreenItem } from "../services/screens";
 import { colors, spacing } from "../theme";
-import type { ScreenItem } from "../services/screens";
 
 type TabBarProps = {
   state: any;
