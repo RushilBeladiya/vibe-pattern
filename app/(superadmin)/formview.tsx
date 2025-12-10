@@ -1,0 +1,12 @@
+import { FormViewScreen } from "@/src/features/superadmin";
+import { Stack } from "expo-router";
+import React from "react";
+
+export default function FormViewRoute() {
+  return (
+    <>
+      <Stack.Screen options={{ headerShown: false, gestureEnabled: false }} />
+      <FormViewScreen />
+    </>
+  );
+}

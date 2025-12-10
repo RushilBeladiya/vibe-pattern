@@ -92,7 +92,6 @@ export const sendRequest = async ({
       data,
       headers,
     };
-    console.log("Request Config Data -> ", requestConfig);
 
     const response = await apiClient.request(requestConfig);
 

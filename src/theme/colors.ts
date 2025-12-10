@@ -9,12 +9,6 @@ export const colors = {
   secondaryLight: "#f5eaf8",
   secondaryDark: "#d4b8e0",
 
-  // Accent Colors
-  accent: "#9c27b0",
-  accentLight: "#ba68c8",
-  accentDark: "#7b1fa2",
-
-  // Neutral Colors
   background: "#f8f9fa",
   surface: "#ffffff",
   surfaceLight: "#fafafa",
